@@ -1,29 +1,29 @@
-// Last updated: 6/29/2026, 3:56:27 PM
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
-class Solution {
-public:
-    ListNode* reverseList(ListNode* head) {
-        ListNode* prev=NULL;
-        ListNode* curr=head;
-        ListNode* next=NULL;
-
-        while(curr!=NULL){
-            //as long as current node exists
-            next=curr-> next;
-            curr->next=prev;
-            prev=curr;
-            curr=next;
-        }
-        return prev;    
-
-    }
-};
+// Last updated: 12/2/2026, 8:32:41 PM
+1/**
+2 * Definition for singly-linked list.
+3 * struct ListNode {
+4 *     int val;
+5 *     ListNode *next;
+6 *     ListNode() : val(0), next(nullptr) {}
+7 *     ListNode(int x) : val(x), next(nullptr) {}
+8 *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+9 * };
+10 */
+11class Solution {
+12public:
+13    ListNode* reverseList(ListNode* head) {
+14        ListNode* prev=NULL;
+15        ListNode* curr=head;
+16        ListNode* next=NULL;
+17
+18        while(curr!=NULL){
+19            //as long as current node exists
+20            next=curr-> next;
+21            curr->next=prev;
+22            prev=curr;
+23            curr=next;
+24        }
+25        return prev;    
+26
+27    }
+28};
